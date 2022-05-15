@@ -11,3 +11,5 @@ console.log("\nFilenames in directory:");
 filenames.forEach((file) => {
     console.log("File:", file);
 });
+
+${config.browsers.map(b=>browser(b, resInfo[b]))}
